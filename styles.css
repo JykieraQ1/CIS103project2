@@ -1,0 +1,106 @@
+/* GRID LAYOUT */
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Fonts */
+h1, h2 {
+    font-family: 'DM Serif Display', serif;
+}
+body, p, label, input, button {
+    font-family: 'Libertinus Serif Display', serif;
+}
+
+/* General Page Styling */
+body {
+    margin: 0;
+    background: #f5f5f5; /* light gray */
+    color: #222;
+}
+
+/* Header */
+header {
+    background: #1b4d89; /* navy blue */
+    color: #ffc857; /* warm gold */
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+/* Card sections */
+.card {
+    background: #ffffff; /* white */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+}
+
+/* Headings */
+h2 {
+    color: #1b4d89; /* navy for section headings */
+}
+
+/* Candidate Photo */
+.candidate-photo {
+    width: 80%;
+    max-width: 300px;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+/* Buttons */
+button {
+    padding: 14px 24px;
+    border: none;
+    border-radius: 6px;
+    background: #3a6ea5; /* steel blue */
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: #ffc857; /* warm gold on hover */
+    color: #1b4d89; /* navy text when hovering */
+}
+
+/* Form Inputs */
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 16px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+}
+input:focus {
+    border-color: #1b4d89; /* navy blue on focus */
+    outline: none;
+}
+/* Footer */
+footer {
+    background: #1b4d89; /* navy blue */
+    color: #ffc857; /* warm gold */
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+footer a {
+    color: #ffc857; /* warm gold */
+    text-decoration: none;
+}
+footer a:hover {
+    text-decoration: underline;
+}  
